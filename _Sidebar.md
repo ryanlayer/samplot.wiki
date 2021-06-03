@@ -1,0 +1,6 @@
+- [Home (Quickstart)](https://github.com/jbelyeu/samplot/wiki)
+- [Basic Options](https://github.com/jbelyeu/samplot/wiki/Basic-Options)
+  - [Advanced Options](https://github.com/jbelyeu/samplot/wiki/Advanced-Options)
+- [Plotting ONT, PacBio, and 10X Data](https://github.com/jbelyeu/samplot/wiki/Plotting-ONT,-PacBio,-and-10X-Data)
+- [Plotting Variants from a VCF](https://github.com/jbelyeu/samplot/wiki/Plotting-Variants-from-a-VCF)
+- [Testing Samplot](https://github.com/jbelyeu/samplot/wiki/Testing-Samplot)
